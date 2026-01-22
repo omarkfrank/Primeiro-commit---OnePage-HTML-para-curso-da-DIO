@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha OnePage de Exemplo</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #f3f3f3;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        nav a {
+            margin-right: 15px;
+        }
+
+        section {
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bem-vindo à Minha Página HTML</h1>
+        <p>Esta é uma página simples criada para o curso da DIO.</p>
+
+        <!-- Links internos -->
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#lista">Listas</a>
+            <a href="#links">Links úteis</a>
+        </nav>
+    </header>
+
+    <section id="sobre">
+        <h2>Sobre o Projeto</h2>
+        <p>
+            Esta página demonstra o uso das principais tags do HTML, incluindo 
+            <strong>títulos, parágrafos, listas, links</strong> e alguns atributos.
+        </p>
+        <p>A tag <code>&lt;strong&gt;</code> deixa o texto em destaque.</p>
+    </section>
+
+    <section id="lista">
+        <h2>Exemplo de Listas</h2>
+
+        <h3>Lista Ordenada</h3>
+        <ol>
+            <li>Aprender HTML</li>
+            <li>Estudar CSS</li>
+            <li>Praticar JavaScript</li>
+        </ol>
+
+        <h3>Lista Não Ordenada</h3>
+        <ul>
+            <li>Café</li>
+            <li>Água</li>
+            <li>Chá</li>
+        </ul>
+    </section>
+
+    <section id="links">
+        <h2>Links úteis</h2>
+
+        <!-- Link externo -->
+        <p>
+            Acesse o site da 
+            <a href="https://www.dio.me" target="_blank" rel="noopener noreferrer">
+                DIO
+            </a>
+            para mais cursos.
+        </p>
+
+        <!-- Link âncora -->
+        <p>
+            Voltar ao <a href="#topo">topo da página</a>.
+        </p>
+    </section>
+
+    <footer style="margin-top: 40px; padding: 10px; background: #eee; border-radius: 8px;">
+        <p>&copy; 2026 - Criado para estudo de HTML</p>
+    </footer>
+
+</body>
+</html>
